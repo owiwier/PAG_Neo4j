@@ -4,7 +4,7 @@ import json
 import math
 
 URI = "bolt://localhost:7687"
-AUTH = ("neo4j", "Owiwier2026")
+AUTH = ("neo4j", "xxx")
 DB_NAME = "torun2"
 
 def haversine_distance(lat1, lon1, lat2, lon2):
@@ -138,4 +138,5 @@ def import_data():
 
 
 if __name__ == "__main__":
+
     import_data()
